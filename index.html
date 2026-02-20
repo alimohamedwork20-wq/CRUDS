@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Free Web tutorials">
+  <meta name="keywords" content="HTML,CSS,XML,JavaScript">
+  <meta name="author" content="John Doe">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./test.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <div class="contener">
+    <header>
+      <h1 id="h1">CRUSD</h1>
+      <p id="p">PRODICT MANAGEMENT SYSTEM</p>
+    </header>
+    <div class="inputs">
+      <form>
+        <input type="text" name="" id="title" placeholder="title">
+        <div class="input-math">
+          <input onkeyup="total()" type="number" name="price" id="price" placeholder="price">
+          <input onkeyup="total()" type="number" name="Taxes" id="Taxes" placeholder="Taxes">
+          <input onkeyup="total()" type="number" name="ads" id="ads" placeholder="ads">
+          <input onkeyup="total()" type="number" name="discount" id="discount" placeholder="discount">
+          <small onkeyup="total()" id="total"></small>
+        </div>
+        <input type="number" name="count" id="count" placeholder="count">
+        <input type="text" name="category" id="category" placeholder="category">
+        <button type="button" onclick="create()" id="submit">create</button>
+      </form>
+    </div>
+    <div class="searsh">
+      <input onkeyup="searshdata(this.value)" type="text" name="searsh" placeholder="searsh" id="searsh">
+      <div class="btn-searsh">
+        <button id="Title"  onclick="searshData(this.id)">Search By Title</button>
+        <button id="Category" onclick="searshData(this.id)">Search By Category</button>
+      </div>
+    </div>
+    <div id="deleteAll">
+      <button onclick="clearall()" id="all">Delete All</button>
+    </div>
+    <table>
+      <tr>
+        <th>id</th>
+        <th>title</th>
+        <th>price</th>
+        <th>taxes</th>
+        <th>ads</th>
+        <th>discount</th>
+        <th>total</th>
+        <th>category</th>
+        <th>update</th>
+        <th>delete</th>
+      </tr>
+      <tbody id="body">
+
+        <!-- js -->
+         
+      </tbody>
+    </table>
+     <!-- scroll -->
+    <button id="scroll">↑</button>
+
+    <button onclick="nightMod()" id="night"><i class="fa-solid fa-moon"></i></button>
+    <button onclick="off()" id="morning">off</i></button>
+  </div>
+
+  <script src="./test.js"></script>
+</body>

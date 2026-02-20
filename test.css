@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    transition: 0.3s;
+}
+
+body {
+    background-color: rgb(36, 36, 36);
+    transition: 0.4s;
+}
+
+header {
+    text-align: center;
+    margin-top: 4%;
+}
+
+header p {
+    font-weight: 600;
+    word-spacing: 2px;
+    letter-spacing: 1px;
+    color: white;
+}
+
+header h1 {
+    color: white;
+}
+
+.inputs {
+    margin-top: 5%;
+}
+
+.inputs form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 0 8%;
+}
+
+input {
+    padding: 15px;
+    border-radius: 5px;
+    background-color:   rgb(20, 20, 20);
+    border: rgb(20, 20, 20) solid 2px;
+    outline: none;
+    color: white;
+    cursor: pointer;
+    
+}
+
+input:focus {
+    background-color: black;
+    transform: scale(1.1);
+}
+
+form button {
+    border-radius: 20px;
+    padding: 6px 0;
+    font-size: 20px;
+    background-color: rgb(94, 29, 155);
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: rgb(126, 57, 190);
+    letter-spacing: 2px;
+}
+
+#total {
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+    font-size: 17px;
+    border-radius: 8px;
+    cursor: default;
+}
+
+#total::before {
+    content: 'total: ';
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+#discount:focus {
+    transform: scale(1);
+}
+
+/* ===== Search ===== */
+
+.searsh {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 0 8%;
+    margin-top: 2%;
+    gap: 10px;
+}
+
+#searsh:focus {
+    transform: scale(1.1);
+}
+
+.btn-searsh {
+    display: flex;
+    justify-content: space-around;
+}
+
+.btn-searsh button {
+    padding: 10px 20px;
+    width: 40%;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(94, 29, 155);
+    color: white;
+    cursor: pointer;
+}
+
+.btn-searsh button:hover {
+    background-color: rgb(126, 57, 190);
+}
+
+/* ===== Table ===== */
+
+table {
+    width: 100%;
+    padding: 20px 7%;       /* اتقلل */
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-weight: 600;
+    color: white;
+}
+
+table th {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 15px 0;
+    font-size: 18px;
+    border-bottom: 2px solid rgb(126, 126, 126);
+}
+
+table button {
+    background-color: rgb(94, 29, 155);
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 20px;
+    margin: 5px 0;
+    cursor: pointer;
+    width: 80%;
+}
+
+table button:hover {
+    background-color: rgb(126, 57, 190);
+    transform: scale(1.05);
+}
+
+/* ===== Delete All ===== */
+
+#deleteAll {
+    padding: 0 8%;
+    margin-top: 10px;
+    opacity: 1;
+}
+
+#deleteAll button {
+    padding: 10px;
+    width: 100%;
+    margin-top: 2%;
+    font-size: 18px;
+    letter-spacing: 2px;
+    background-color: rgb(94, 29, 155);
+    border: none;
+    color: white;
+    border-radius: 20px;
+}
+
+#deleteAll button:hover {
+    background-color: rgb(126, 57, 190);
+    font-size: 19px;
+}
+
+/* ===== Floating Buttons ===== */
+
+#scroll,
+#night {
+    padding: 3px 15px;
+    border: none;
+    border-radius: 50%;
+    font-size: 25px;
+    font-weight: 700;
+    background-color: rgb(126, 38, 208);
+    color: white;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    cursor: pointer;
+    z-index: 1000;
+}
+#scroll{
+    font-weight: 900;
+}
+#night {
+    margin-bottom: 4%;
+    font-size: 18px;
+    padding: 10px;
+}
+
+#morning {
+    padding: 5px 8px;
+    border: none;
+    border-radius: 50%;
+    font-size: 20px;
+    font-weight: 700;
+    background-color: rgb(126, 38, 208);
+    color: white;
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    cursor: pointer;
+    z-index: 1000;
+    display: none;
+}
+
+.nightt {
+    background-color: black;
+    color: black;
+}
